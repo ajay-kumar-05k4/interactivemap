@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Map</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="sidebar">
+            <h2>Interactive Map</h2>
+            <div id="search-container">
+                <input type="text" id="search-input" placeholder="Search for locations...">
+                <div id="suggestions"></div>
+            </div>
+            <div id="filters">
+                <h3>Filters</h3>
+                <button class="filter-btn" data-category="all">All</button>
+                <button class="filter-btn" data-category="restaurants">Restaurants</button>
+                <button class="filter-btn" data-category="hospitals">Hospitals</button>
+                <button class="filter-btn" data-category="atms">ATMs</button>
+            </div>
+            <div id="favorites">
+                <h3>Favorites</h3>
+                <ul id="favorites-list"></ul>
+            </div>
+            <div id="route-info">
+                <h3>Route Info</h3>
+                <p id="route-details"></p>
+            </div>
+            <div id="distance-calculator">
+                <h3>Distance Calculator</h3>
+                <input type="text" id="start-location" placeholder="Start location">
+                <input type="text" id="end-location" placeholder="End location">
+                <button id="calculate-distance">Calculate Distance</button>
+                <p id="distance-result"></p>
+            </div>
+            <button id="toggle-sidebar">Toggle Sidebar</button>
+            <button id="dark-mode-toggle">Toggle Dark Mode</button>
+        </div>
+        <div id="map"></div>
+    </div>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Custom JS -->
+    <script src="js/map.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Central Park Cafe",
+        "address": "123 Park Ave, New York, NY",
+        "lat": 40.785091,
+        "lng": -73.968285,
+        "category": "restaurants",
+        "image": "https://via.placeholder.com/100?text=Cafe"
+    },
+    {
+        "name": "City Hospital",
+        "address": "456 Health St, New York, NY",
+        "lat": 40.780841,
+        "lng": -73.959045,
+        "category": "hospitals",
+        "image": "https://via.placeholder.com/100?text=Hospital"
+    },
+    {
+        "name": "Downtown ATM",
+        "address": "789 Money Rd, New York, NY",
+        "lat": 40.778900,
+        "lng": -73.962500,
+        "category": "atms",
+        "image": "https://via.placeholder.com/100?text=ATM"
+    }
+]
